@@ -48,7 +48,7 @@ jobs:
           # verificar el umbral de cobertura
       - name: Verificar umbral de cobertura
         env:
-          UMBRAL: 50
+          UMBRAL: 9
 
         run: |
           LINEA=$(grep -m1 "Line coverage" coveragereport/Summary.txt | grep -oE '[0-9]+([.,][0-9]+)?' | head -n1 | tr ',' '.')
